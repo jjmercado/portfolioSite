@@ -51,7 +51,7 @@ const skills = [
   { area: '3D', text: 'Blender: Modellieren, Retopology, Texturen, Rigging und Animation' },
   { area: 'Web', text: 'HTML, CSS, JavaScript, Vue und Nuxt' },
   { area: 'Im Beruf', text: 'Softwaretest, PowerShell und Azure DevOps' },
-  { area: 'Alltag', text: 'Git, Linux und Windows' },
+  { area: 'Alltag', text: 'Linux und Windows' },
 ]
 
 usePageMeta({
