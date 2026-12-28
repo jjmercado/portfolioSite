@@ -14,7 +14,7 @@
           <div>
             <h2 id="blackbird" class="text-3xl font-bold tracking-tight">Blackbird</h2>
             <p class="mt-3 max-w-2xl text-lg">
-              Ein Singleplayer-Action-RPG im Stil der alten MMOs, für Leute, die keine 40 Stunden pro Woche mehr zum Spielen haben. In Entwicklung mit Unity und Blender.
+              Ein Singleplayer-Action-RPG im Stil der alten MMOs, für Leute, die keine 40 Stunden pro Woche mehr zum Spielen haben. In Entwicklung mit Unity und Blender, das Video zeigt einen frühen Stand.
             </p>
           </div>
           <NuxtLink to="/games/blackbird" class="btn justify-self-start">Blackbird ansehen</NuxtLink>

@@ -32,4 +32,4 @@ Der Code dieser Website steht unter der [MIT] Lizenz.
 
 - **Assets & Inhalt:** Alle Bilder, Videos und Texte auf dieser Website sind mein geistiges Eigentum (Copyright) und stehen nicht unter der MIT-Lizenz. Eine Verwendung dieser Assets ist ohne ausdrückliche Genehmigung nicht gestattet.
 
-- **Haftungsausschluss:** Dies ist ein privates Portfolio. Ich übernehme keine Haftung für Schäden, die durch das Herunterladen oder die Nutzung der hier verlinkten Projekte entstehen. Offizielle und sichere Downloads sind ausschließlich über meine offizielle Website [https://jjmercado.github.io/portfolioSite/] oder dieses GitHub-Repository verfügbar. Jegliche Kopien auf anderen Domains sind nicht autorisiert.
+- **Haftungsausschluss:** Dies ist mein persönliches Portfolio. Ich übernehme keine Haftung für Schäden, die durch das Herunterladen oder die Nutzung der hier verlinkten Projekte entstehen. Offizielle und sichere Downloads sind ausschließlich über meine offizielle Website [https://jjmercado.github.io/portfolioSite/] oder dieses GitHub-Repository verfügbar. Jegliche Kopien auf anderen Domains sind nicht autorisiert.

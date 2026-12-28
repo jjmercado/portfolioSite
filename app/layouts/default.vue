@@ -24,14 +24,18 @@
         <div>
           <h2 class="h-section">Schreib mir</h2>
           <p class="mt-3 max-w-xl">Feedback zu den Spielen, eine Frage zu Blackbird oder eine Idee für ein gemeinsames Projekt: Ich freue mich über Post.</p>
-          <a href="mailto:astralanvil@gmail.com" class="btn mt-6">astralanvil@gmail.com</a>
+          <a :href="`mailto:${CONTACT_EMAIL}`" class="btn mt-6">{{ CONTACT_EMAIL }}</a>
         </div>
         <div class="flex gap-6">
           <a href="https://github.com/jjmercado" class="link" rel="me">GitHub</a>
           <a href="https://linkedin.com/in/jeremy-mercado-773671296" class="link" rel="me">LinkedIn</a>
         </div>
       </div>
-      <p class="wrap pb-8 text-sm">© Jeremy Mercado</p>
+      <div class="wrap flex flex-wrap gap-x-6 gap-y-2 pb-8 text-sm">
+        <span>© Jeremy Mercado</span>
+        <NuxtLink to="/impressum" class="hover:text-white">Impressum</NuxtLink>
+        <NuxtLink to="/datenschutz" class="hover:text-white">Datenschutz</NuxtLink>
+      </div>
     </footer>
   </div>
 </template>

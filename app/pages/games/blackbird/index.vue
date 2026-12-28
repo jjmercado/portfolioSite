@@ -5,7 +5,7 @@
       <p class="mt-4 max-w-2xl text-lg">
         Ein Singleplayer-Action-RPG, das deine Zeit respektiert: Dungeons, Handwerk und Ausrüstung wie in einem MMO, aber so gebaut, dass sich auch ein kurzer Abend lohnt.
       </p>
-      <p class="mt-4 text-sm">In Entwicklung mit Unity (C#) und Blender. Noch nicht spielbar veröffentlicht.</p>
+      <p class="mt-4 text-sm">In Entwicklung mit Unity (C#) und Blender. Noch nicht spielbar veröffentlicht. Die Aufnahmen zeigen einen frühen Stand, das Spiel ist inzwischen weiter.</p>
       <Clip src="/games/blackbird/videos/dorf.mp4" poster="/games/blackbird/images/dorf.jpg" label="Die Spielfigur läuft durch das Dorf" fill frame-class="mt-8 aspect-video rounded-xl bg-black" />
     </div>
 
@@ -28,7 +28,7 @@
     </section>
 
     <section class="wrap pt-20">
-      <Clip src="/games/blackbird/videos/kampf.mp4" poster="/games/blackbird/images/kampf.jpg" label="Die Spielfigur greift im Wald mit Schwertwellen an" caption="Schwertangriffe im Wald, aufgenommen aus einem frühen Stand." />
+      <Clip src="/games/blackbird/videos/kampf.mp4" poster="/games/blackbird/images/kampf.jpg" label="Die Spielfigur greift im Wald mit Schwertwellen an" caption="Schwertangriffe im Wald." />
     </section>
 
     <section class="wrap pt-12">

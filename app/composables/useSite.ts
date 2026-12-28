@@ -21,3 +21,15 @@ export const usePageMeta = (options: { title: string; description: string; path:
   })
   useHead({ link: [{ rel: 'canonical', href: url }] })
 }
+
+export const CONTACT_EMAIL = 'astralanvil@gmail.com'
+
+/** Anbieterangaben für Impressum und Datenschutz */
+export const OWNER = {
+  name: 'Jeremy Mercado',
+  street: 'Nürnberger Str. 29',
+  city: '91220 Schnaittach',
+  country: 'Deutschland',
+  phone: '015204219647',
+  vatId: 'DE466450938',
+}
