@@ -15,6 +15,12 @@
         aria-label="Trailer zu Blackbird mit Ton, gut eine Minute lang"
         class="mt-8 aspect-video w-full rounded-xl bg-black"
       />
+      <div class="mt-6 max-w-2xl rounded-lg border border-line bg-panel p-5">
+        <h2 class="font-semibold">Zu den Modellen und Animationen</h2>
+        <p class="mt-2">
+          Die aktuellen Modelle und Animationen sind KI-generiert. Sie sind Platzhalter, mit denen ich ein Gesamtbild für das Spiel entwickle. Ich überarbeite sie gerade alle und tausche sie nach und nach aus.
+        </p>
+      </div>
     </div>
 
     <section class="wrap pt-20">
@@ -51,7 +57,7 @@
 
     <section class="wrap pt-20">
       <h2 class="h-section">Wie eine Figur ins Spiel kommt</h2>
-      <p class="mt-3 max-w-2xl">Fünf Schritte vom fertigen Sculpt bis zur Animation, mit den Fehlern, die mich unterwegs aufgehalten haben.</p>
+      <p class="mt-3 max-w-2xl">Fünf Schritte vom fertigen Sculpt bis zur Animation, gezeigt an meinem eigenen Krieger aus Blender. Mit den Fehlern, die mich unterwegs aufgehalten haben.</p>
       <ol class="mt-6 divide-y divide-line border-y border-line">
         <li v-for="(article, i) in articles" :key="article.path">
           <NuxtLink :to="article.path" class="group flex gap-5 py-5">
@@ -104,7 +110,7 @@ const evolution = [
   { image: '/games/blackbird/images/firstCharacter.png', alt: 'Schlichte Figur mit leuchtend blauem Schwert', text: 'Der erste Versuch. Hier ging es nur darum, eine Figur überhaupt ins Spiel zu bekommen.' },
   { image: '/games/blackbird/images/secondCharacter.png', alt: 'Kleine Figur mit rotem Helm und großem Schwert', text: 'Zweiter Entwurf, deutlich mehr Chibi: großer Helm, kurze Beine.' },
   { image: '/games/blackbird/images/texturing/texturing_result.png', alt: 'Ritter in dunkler Rüstung neben seinem Schwert', text: 'Eine schlankere Mischung aus beiden, mit fertiger Rüstung und Texturen.' },
-  { image: '/games/blackbird/images/heldAktuell.jpg', alt: 'Gehörnter Held in dunkler Rüstung im Dorf', text: 'So sieht der Held heute im Spiel aus, hier mit einem der Rüstungssets.' },
+  { image: '/games/blackbird/images/heldAktuell.jpg', alt: 'Gehörnter Held in dunkler Rüstung im Dorf', text: 'Der aktuelle Platzhalter im Spiel, KI-generiert. Auch ihn ersetze ich noch.' },
 ]
 
 usePageMeta({
