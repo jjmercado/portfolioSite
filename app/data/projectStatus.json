@@ -2,8 +2,8 @@
   "projectName": "Blackbird",
   "projectType": "3D Action-RPG (Indie)",
   "statusLabel": "Aktiv in Entwicklung",
-  "currentFocus": "3D-Animationen, Rigging-Optimierung und Vorbereitung der Animation State Machine",
-  "lastUpdated": "März 2026",
+  "currentFocus": "Feinschliff am Kampfsystem, Treffer-Feedback, Gegner-KI & Animation State Machine",
+  "lastUpdated": "September 2026",
   "devlogSlug": "blackbird",
   "milestones": [
     {
@@ -26,15 +26,15 @@
     },
     {
       "id": 4,
-      "title": "Basis-Animationen (Walk, Run, Blocking, Combat-Posen)",
-      "description": "Iterativer Aufbau der Schlüssel-Posen und flüssiger Bewegungsabläufe.",
+      "title": "Basis-Animationen, Input-Refactoring & Locomotion-Pipeline",
+      "description": "Neue Übergangsanimationen, sauberes Laufgefühl und überarbeitete Eingabelogik.",
       "status": "done"
     },
     {
       "id": 5,
-      "title": "Gegner-Modellierung (Wolf/Drache) & Gegner-Animationen",
-      "description": "Erstellung und Animation der ersten Gegner für die Spielwelt.",
-      "status": "in_progress"
+      "title": "Spielwelt-Aufbau & erstes Wildlife (Hasen)",
+      "description": "Kompletter Welt-Umbau, organisches Level-Layout und dynamische Tier-KI.",
+      "status": "done"
     },
     {
       "id": 6,
@@ -44,14 +44,32 @@
     },
     {
       "id": 7,
-      "title": "Hitboxen, Schadenslogik & Combat-Prototyp",
-      "description": "Reaktives Trefferfeedback und Implementierung des Kampfsystems.",
-      "status": "planned"
+      "title": "Erste Gegner-KI & Combat-Prototyp",
+      "description": "Gegner erkennen den Spieler, verfolgen ihn und können ihn angreifen – erste Kampf-Tests sind möglich.",
+      "status": "in_progress"
     },
     {
       "id": 8,
-      "title": "Erste spielbare Kampf-Demo",
-      "description": "Vollständig spielbarer Test-Build mit erstem Dungeon- / Arena-Kampf.",
+      "title": "Rudimentäres Crafting-System (Upgrades, Scrolls & Flasks)",
+      "description": "Waffen & Rüstungen aufwertbar, magische Schriftrollen und Tränke craftbar – Funktion steht, UI kommt noch.",
+      "status": "done"
+    },
+    {
+      "id": 9,
+      "title": "Erste Game-UI & Inventory-System",
+      "description": "Funktionales HUD (Lebensanzeige, Ressourcen etc.) und ein erstes Inventar-System zum Verwalten von Ausr\u00fcstung und Gegenst\u00e4nden.",
+      "status": "done"
+    },
+    {
+      "id": 10,
+      "title": "Combat-Feinschliff, Crafting-UI & Inventory-Erweiterung",
+      "description": "Treffer-Effekte, Ausweichmechanik, Skill-Integration und ansprechende Interfaces f\u00fcr Crafting und Inventar.",
+      "status": "planned"
+    },
+    {
+      "id": 11,
+      "title": "Sound & Visual FX sowie erste spielbare Demo",
+      "description": "Wuchtige Kampfsounds, Partikeleffekte und ein vollst\u00e4ndig spielbarer Test-Build.",
       "status": "planned"
     }
   ]
