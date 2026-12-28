@@ -10,7 +10,6 @@
         <div class="flex gap-5 sm:gap-8">
           <NuxtLink to="/games" class="py-2 hover:text-white" active-class="text-violet-300">Projekte</NuxtLink>
           <NuxtLink to="/about" class="py-2 hover:text-white" active-class="text-violet-300">Über mich</NuxtLink>
-          <a href="#kontakt" class="py-2 hover:text-white">Kontakt</a>
         </div>
       </nav>
     </header>
@@ -19,20 +18,11 @@
       <slot />
     </main>
 
-    <footer id="kontakt" class="mt-24 border-t border-line bg-panel">
-      <div class="wrap grid gap-8 py-14 md:grid-cols-[1fr_auto] md:items-end">
-        <div>
-          <h2 class="h-section">Schreib mir</h2>
-          <p class="mt-3 max-w-xl">Feedback zu den Spielen, eine Frage zu Blackbird oder eine Idee für ein gemeinsames Projekt: Ich freue mich über Post.</p>
-          <a :href="`mailto:${CONTACT_EMAIL}`" class="btn mt-6">{{ CONTACT_EMAIL }}</a>
-        </div>
-        <div class="flex gap-6">
-          <a href="https://github.com/jjmercado" class="link" rel="me">GitHub</a>
-          <a href="https://linkedin.com/in/jeremy-mercado-773671296" class="link" rel="me">LinkedIn</a>
-        </div>
-      </div>
-      <div class="wrap flex flex-wrap gap-x-6 gap-y-2 pb-8 text-sm">
-        <span>© Jeremy Mercado</span>
+    <footer class="mt-24 border-t border-line">
+      <div class="wrap flex flex-wrap gap-x-6 gap-y-3 py-8 text-sm">
+        <span class="mr-auto">© Jeremy Mercado</span>
+        <a href="https://github.com/jjmercado" class="hover:text-white" rel="me">GitHub</a>
+        <a href="https://linkedin.com/in/jeremy-mercado-773671296" class="hover:text-white" rel="me">LinkedIn</a>
         <NuxtLink to="/impressum" class="hover:text-white">Impressum</NuxtLink>
         <NuxtLink to="/datenschutz" class="hover:text-white">Datenschutz</NuxtLink>
       </div>
