@@ -30,7 +30,7 @@
           Ich mag die Welten von World of Warcraft, das übertriebene Design von Eudemons Online und die schnellen Kämpfe aus Cabal. Mit Familie und Job fehlt mir aber die Zeit für endloses Grinden. In Blackbird stecke ich deshalb die Elemente, die mir an solchen Spielen Spaß machen. Ein MMO wird es nicht.
         </p>
         <p>
-          Künstliche Schranken gibt es dabei nicht. Wer sich früh in ein gefährliches Gebiet traut, darf dort auch seltene Materialien mitnehmen. Messen kannst du dich lokal in der Arena. Vielleicht geht das später auch gegen andere, wenn es einmal einen Server dafür gibt.
+          Künstliche Schranken gibt es dabei nicht. Wer sich früh in ein gefährliches Gebiet traut, darf dort auch seltene Materialien mitnehmen.
         </p>
       </div>
     </section>
