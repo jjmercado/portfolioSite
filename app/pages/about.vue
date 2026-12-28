@@ -3,8 +3,8 @@
     <div class="flex flex-col gap-6 sm:flex-row sm:items-center">
       <NuxtImg src="/application-picture.jpg" alt="Jeremy Mercado" width="144" height="144" class="h-36 w-36 shrink-0 rounded-lg object-cover" />
       <div>
-        <h1 class="text-4xl font-bold tracking-tight">Über mich</h1>
-        <p class="mt-3 text-lg">Ich bin Jeremy, verheiratet, Vater von zwei Kindern und Test-Engineer in einem Softwarehaus. Abends baue ich Spiele.</p>
+        <h1 class="h-page">Über mich</h1>
+        <p class="mt-3 text-xl">Ich bin Jeremy, verheiratet, Vater von zwei Kindern und Test-Engineer in einem Softwarehaus. Abends baue ich Spiele.</p>
       </div>
     </div>
 

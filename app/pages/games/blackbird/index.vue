@@ -1,11 +1,11 @@
 <template>
   <div>
     <div class="wrap pt-14">
-      <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Blackbird</h1>
-      <p class="mt-4 max-w-2xl text-lg">
+      <h1 class="h-page">Blackbird</h1>
+      <p class="mt-4 max-w-2xl text-xl">
         Ein Singleplayer-Action-RPG, das deine Zeit respektiert: Dungeons, Handwerk und Ausrüstung wie in einem MMO, aber so gebaut, dass sich auch ein kurzer Abend lohnt.
       </p>
-      <p class="mt-4 text-sm">Prototyp in Entwicklung, gebaut mit Unity (C#) und Blender für PC und Smartphone. Noch nicht veröffentlicht.</p>
+      <p class="mt-4 text-base">Prototyp in Entwicklung, gebaut mit Unity (C#) und Blender für PC und Smartphone. Noch nicht veröffentlicht.</p>
       <video
         controls
         playsinline
@@ -16,7 +16,7 @@
         class="mt-8 aspect-video w-full rounded-xl bg-black"
       />
       <div class="mt-6 max-w-2xl rounded-lg border border-line bg-panel p-5">
-        <h2 class="font-semibold">Zu den Modellen und Animationen</h2>
+        <h2 class="text-2xl">Zu den Modellen und Animationen</h2>
         <p class="mt-2">
           Die aktuellen Modelle und Animationen sind KI-generiert. Sie sind Platzhalter, mit denen ich ein Gesamtbild für das Spiel entwickle. Ich überarbeite sie gerade alle und tausche sie nach und nach aus.
         </p>
@@ -50,7 +50,7 @@
       <div class="mt-8 grid gap-6 grid-cols-2 lg:grid-cols-4">
         <figure v-for="step in evolution" :key="step.image">
           <img :src="asset(step.image)" :alt="step.alt" loading="lazy" class="aspect-square w-full rounded-lg bg-panel object-cover">
-          <figcaption class="mt-3 text-sm">{{ step.text }}</figcaption>
+          <figcaption class="mt-3 text-base">{{ step.text }}</figcaption>
         </figure>
       </div>
     </section>
@@ -61,9 +61,9 @@
       <ol class="mt-6 divide-y divide-line border-y border-line">
         <li v-for="(article, i) in articles" :key="article.path">
           <NuxtLink :to="article.path" class="group flex gap-5 py-5">
-            <span class="w-5 shrink-0 text-xl font-bold text-violet-300" aria-hidden="true">{{ i + 1 }}</span>
+            <span class="w-5 shrink-0 font-display text-2xl leading-7 text-gold" aria-hidden="true">{{ i + 1 }}</span>
             <span>
-              <span class="block text-lg font-semibold text-white group-hover:text-violet-300">{{ article.title }}</span>
+              <span class="block text-lg font-semibold text-white group-hover:text-gold">{{ article.title }}</span>
               <span class="mt-1 block">{{ article.description }}</span>
             </span>
           </NuxtLink>

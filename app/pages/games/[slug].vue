@@ -1,7 +1,7 @@
 <template>
   <div v-if="game" class="wrap max-w-3xl pt-14">
-    <h1 class="text-4xl font-bold tracking-tight">{{ game.title }}</h1>
-    <p class="mt-4 text-lg">{{ game.description }}</p>
+    <h1 class="h-page">{{ game.title }}</h1>
+    <p class="mt-4 text-xl">{{ game.description }}</p>
 
     <Clip :src="game.meta.video" :poster="game.meta.image" :label="`Spielszene aus ${game.title}`" class="mt-8" />
 
@@ -10,9 +10,9 @@
       <a :href="asset(game.meta.downloads.linux)" download class="btn">Für Linux laden</a>
       <a :href="game.meta.githubLink" class="btn-quiet">Quellcode auf GitHub</a>
     </div>
-    <p class="mt-4 text-sm">{{ game.meta.language }} mit {{ game.meta.framework }}, gebaut mit {{ game.meta.buildsystem }}. Entwicklungszeit: {{ game.meta.devtime }}.</p>
+    <p class="mt-4 text-base">{{ game.meta.language }} mit {{ game.meta.framework }}, gebaut mit {{ game.meta.buildsystem }}. Entwicklungszeit: {{ game.meta.devtime }}.</p>
 
-    <div class="prose prose-invert mt-10 max-w-none">
+    <div class="text-page mt-10">
       <ContentRenderer :value="game" />
     </div>
 

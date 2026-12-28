@@ -1,9 +1,9 @@
 <template>
   <article v-if="article" class="wrap max-w-3xl pt-14">
     <NuxtLink to="/games/blackbird" class="link">Blackbird</NuxtLink>
-    <h1 class="mt-4 text-4xl font-bold tracking-tight">{{ article.title }}</h1>
-    <p class="mt-4 text-lg">{{ article.description }}</p>
-    <div class="prose prose-invert mt-8 max-w-none">
+    <h1 class="mt-4 h-page">{{ article.title }}</h1>
+    <p class="mt-4 text-xl">{{ article.description }}</p>
+    <div class="text-page mt-8">
       <ContentRenderer :value="article" />
     </div>
     <nav class="mt-14 flex flex-wrap justify-between gap-4 border-t border-line pt-6" aria-label="Weitere Schritte">

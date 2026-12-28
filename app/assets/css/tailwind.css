@@ -1,21 +1,29 @@
+@import '@fontsource/im-fell-english-sc/latin-400.css';
+@import '@fontsource/alegreya-sans/latin-400.css';
+@import '@fontsource/alegreya-sans/latin-500.css';
+@import '@fontsource/alegreya-sans/latin-700.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   html { @apply scroll-smooth; scroll-padding-top: 5rem; }
-  body { @apply bg-ink text-mist antialiased; }
-  h1, h2, h3 { @apply text-white text-balance; }
-  :focus-visible { @apply outline outline-2 outline-offset-4 outline-violet-400; }
+  body { @apply bg-ink font-sans text-lg text-mist antialiased; }
+  h1, h2 { @apply font-display text-gold text-balance; }
+  h3 { @apply text-white text-balance; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-gold; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
   }
 }
 
 @layer components {
-  .wrap { @apply mx-auto w-full max-w-5xl px-5 sm:px-8; }
-  .h-section { @apply text-2xl font-bold tracking-tight sm:text-3xl; }
-  .btn { @apply inline-flex items-center rounded-md bg-violet-600 px-5 py-3 font-semibold text-white transition-colors hover:bg-violet-500; }
-  .btn-quiet { @apply inline-flex items-center rounded-md border border-line px-5 py-3 font-semibold text-white transition-colors hover:border-violet-400; }
-  .link { @apply font-medium text-violet-300 underline underline-offset-4 hover:text-violet-200; }
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .h-page { @apply text-5xl leading-none sm:text-6xl; }
+  .h-section { @apply text-3xl leading-tight sm:text-4xl; }
+  .btn { @apply inline-flex items-center rounded bg-gold px-5 py-3 font-bold text-ink transition-colors hover:bg-white; }
+  .btn-quiet { @apply inline-flex items-center rounded border border-line px-5 py-3 font-bold text-white transition-colors hover:border-gold; }
+  .link { @apply font-medium text-gold underline decoration-gold/50 underline-offset-4 hover:decoration-gold; }
+  .text-page { @apply prose prose-lg prose-invert max-w-none prose-headings:font-normal prose-headings:text-gold prose-h2:text-3xl prose-p:text-mist prose-li:text-mist prose-li:marker:text-gold; }
 }
