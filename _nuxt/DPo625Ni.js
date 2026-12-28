@@ -1,0 +1,1 @@
+import{_ as s,c as a,o,h as r}from"./_IV1Z2Ju.js";const t={};function n(e,c){return o(),a("table",null,[r(e.$slots,"default")])}const _=Object.assign(s(t,[["render",n]]),{__name:"ProseTable"});export{_ as default};
