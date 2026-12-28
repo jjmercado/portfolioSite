@@ -5,35 +5,43 @@
       <p class="mt-4 max-w-2xl text-lg">
         Ein Singleplayer-Action-RPG, das deine Zeit respektiert: Dungeons, Handwerk und Ausrüstung wie in einem MMO, aber so gebaut, dass sich auch ein kurzer Abend lohnt.
       </p>
-      <p class="mt-4 text-sm">In Entwicklung mit Unity (C#) und Blender. Noch nicht spielbar veröffentlicht. Die Aufnahmen zeigen einen frühen Stand, das Spiel ist inzwischen weiter.</p>
-      <Clip src="/games/blackbird/videos/dorf.mp4" poster="/games/blackbird/images/dorf.jpg" label="Die Spielfigur läuft durch das Dorf" fill frame-class="mt-8 aspect-video rounded-xl bg-black" />
+      <p class="mt-4 text-sm">Prototyp in Entwicklung, gebaut mit Unity (C#) und Blender für PC und Smartphone. Noch nicht veröffentlicht.</p>
+      <video
+        controls
+        playsinline
+        preload="none"
+        :src="asset('/games/blackbird/videos/trailer.mp4')"
+        :poster="asset('/games/blackbird/images/trailer.jpg')"
+        aria-label="Trailer zu Blackbird mit Ton, gut eine Minute lang"
+        class="mt-8 aspect-video w-full rounded-xl bg-black"
+      />
     </div>
 
-    <section class="wrap grid gap-10 pt-20 md:grid-cols-2">
-      <div>
-        <h2 class="h-section">Die Idee</h2>
-        <p class="mt-4">
+    <section class="wrap pt-20">
+      <h2 class="h-section">Die Idee</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2 md:gap-10">
+        <p>
           Ich mag die Welten von World of Warcraft, das übertriebene Design von Eudemons Online und die schnellen Kämpfe aus Cabal. Mit Familie und Job fehlt mir aber die Zeit für endloses Grinden. Blackbird soll das Beste daraus in ein Spiel für eine Person packen.
         </p>
-        <p class="mt-4">
+        <p>
           Künstliche Schranken gibt es dabei nicht. Wer sich früh in ein gefährliches Gebiet traut, darf dort auch seltene Materialien mitnehmen.
         </p>
       </div>
-      <div>
-        <h2 class="h-section">Was schon im Spiel steckt</h2>
-        <ul class="mt-4 space-y-3">
-          <li v-for="feature in features" :key="feature.name"><strong class="text-white">{{ feature.name }}:</strong> {{ feature.text }}</li>
-        </ul>
+    </section>
+
+    <section class="wrap space-y-14 pt-20" aria-label="Was schon im Spiel steckt">
+      <div v-for="feature in features" :key="feature.clip" class="grid items-center gap-6 md:grid-cols-[3fr_2fr] md:gap-10">
+        <Clip :src="`/games/blackbird/videos/${feature.clip}.mp4`" :poster="`/games/blackbird/images/${feature.clip}.jpg`" :label="feature.label" fill frame-class="aspect-video rounded-lg bg-black" />
+        <div>
+          <h2 class="h-section">{{ feature.name }}</h2>
+          <p class="mt-3">{{ feature.text }}</p>
+        </div>
       </div>
     </section>
 
     <section class="wrap pt-20">
-      <Clip src="/games/blackbird/videos/kampf.mp4" poster="/games/blackbird/images/kampf.jpg" label="Die Spielfigur greift im Wald mit Schwertwellen an" caption="Schwertangriffe im Wald." />
-    </section>
-
-    <section class="wrap pt-12">
       <h2 class="h-section">So hat sich der Held verändert</h2>
-      <div class="mt-8 grid gap-6 sm:grid-cols-3">
+      <div class="mt-8 grid gap-6 grid-cols-2 lg:grid-cols-4">
         <figure v-for="step in evolution" :key="step.image">
           <img :src="asset(step.image)" :alt="step.alt" loading="lazy" class="aspect-square w-full rounded-lg bg-panel object-cover">
           <figcaption class="mt-3 text-sm">{{ step.text }}</figcaption>
@@ -66,21 +74,42 @@ const { data: articles } = await useAsyncData('blackbird-articles', () =>
   queryCollection('blackbird').order('step', 'ASC').all())
 
 const features = [
-  { name: 'Spielwelt', text: 'ein Dorf mit Umland, in dem Hasen vor dir davonhoppeln' },
-  { name: 'Kampf', text: 'Gegner entdecken dich, verfolgen dich und greifen an' },
-  { name: 'Handwerk', text: 'Waffen und Rüstung aufwerten, Schriftrollen und Tränke herstellen' },
-  { name: 'Inventar', text: 'Ausrüstung und Materialien sammeln, vergleichen und anlegen' },
+  {
+    clip: 'ruestungen',
+    name: 'Rüstungssets',
+    text: 'Jedes Set bringt eigene Fähigkeiten mit. Mal steht der Boden in Flammen, mal wachsen Kristalle aus ihm. Wer die Rüstung wechselt, kämpft also auch anders.',
+    label: 'Die Spielfigur kämpft mit Feuer, dunklen Kristallen und Eis gegen Gruppen von Gegnern',
+  },
+  {
+    clip: 'begleiter',
+    name: 'Begleiter',
+    text: 'Fabelwesen wie Wolpertinger, Leshy und Nue ziehen mit dir durch die Welt. Zwei davon kannst du gleichzeitig beschwören. Neue bekommst du über Seelensteine, die Alpha-Tiere manchmal zurücklassen.',
+    label: 'Zwei Fabelwesen folgen der Spielfigur durch das Dorf',
+  },
+  {
+    clip: 'drache',
+    name: 'Der Drache',
+    text: 'Wer zu lange rastet, bekommt Besuch.',
+    label: 'Ein Drache landet auf einem Hügel und greift die Spielfigur an',
+  },
+  {
+    clip: 'handy',
+    name: 'Auch auf dem Handy',
+    text: 'Blackbird läuft auf dem PC und auf dem Smartphone. Diese Szenen sind auf einem echten Gerät aufgenommen, mit eigener Touch-Steuerung.',
+    label: 'Blackbird auf einem Smartphone mit Steuerung per Touch',
+  },
 ]
 
 const evolution = [
   { image: '/games/blackbird/images/firstCharacter.png', alt: 'Schlichte Figur mit leuchtend blauem Schwert', text: 'Der erste Versuch. Hier ging es nur darum, eine Figur überhaupt ins Spiel zu bekommen.' },
   { image: '/games/blackbird/images/secondCharacter.png', alt: 'Kleine Figur mit rotem Helm und großem Schwert', text: 'Zweiter Entwurf, deutlich mehr Chibi: großer Helm, kurze Beine.' },
   { image: '/games/blackbird/images/texturing/texturing_result.png', alt: 'Ritter in dunkler Rüstung neben seinem Schwert', text: 'Eine schlankere Mischung aus beiden, mit fertiger Rüstung und Texturen.' },
+  { image: '/games/blackbird/images/heldAktuell.jpg', alt: 'Gehörnter Held in dunkler Rüstung im Dorf', text: 'So sieht der Held heute im Spiel aus, hier mit einem der Rüstungssets.' },
 ]
 
 usePageMeta({
   title: 'Blackbird, ein Action-RPG in Entwicklung | Jeremy Mercado',
-  description: 'Ein Singleplayer-Action-RPG im Stil der alten MMOs, gebaut mit Unity und Blender. Mit Einblicken, wie die Hauptfigur entstanden ist.',
+  description: 'Trailer und Einblicke: ein Singleplayer-Action-RPG für PC und Smartphone, gebaut mit Unity und Blender. Dazu, wie die Hauptfigur entstanden ist.',
   path: '/games/blackbird',
 })
 </script>

@@ -9,12 +9,12 @@
 
     <section class="wrap" aria-labelledby="blackbird">
       <div class="overflow-hidden rounded-xl border border-line bg-panel">
-        <Clip src="/games/blackbird/videos/dorf.mp4" poster="/games/blackbird/images/dorf.jpg" label="Die Spielfigur läuft durch das Dorf in Blackbird" fill frame-class="aspect-video bg-black" />
+        <Clip src="/games/blackbird/videos/teaser.mp4" poster="/games/blackbird/images/teaser.jpg" label="Szenen aus Blackbird: das Dorf, Kämpfe mit Feuer und Kristallen und ein Drache" fill frame-class="aspect-video bg-black" />
         <div class="grid gap-6 p-6 sm:p-8 md:grid-cols-[1fr_auto] md:items-end">
           <div>
             <h2 id="blackbird" class="text-3xl font-bold tracking-tight">Blackbird</h2>
             <p class="mt-3 max-w-2xl text-lg">
-              Ein Singleplayer-Action-RPG im Stil der alten MMOs, für Leute, die keine 40 Stunden pro Woche mehr zum Spielen haben. In Entwicklung mit Unity und Blender, das Video zeigt einen frühen Stand.
+              Ein Singleplayer-Action-RPG im Stil der alten MMOs, für Leute, die keine 40 Stunden pro Woche mehr zum Spielen haben. Prototyp in Entwicklung, für PC und Smartphone.
             </p>
           </div>
           <NuxtLink to="/games/blackbird" class="btn justify-self-start">Blackbird ansehen</NuxtLink>
