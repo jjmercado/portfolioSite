@@ -1,13 +1,11 @@
 ---
 title: 'Pong'
-description: 'Dieses Projekt ist meine Umsetzung von Pong, dem Pionier der Videospielgeschichte. Entwickelt in C++ mit der SFML-Bibliothek, lag der Schwerpunkt hier auf der präzisen Berechnung von Reflexionsphysik, der Implementierung einer einfachen KI und der Synchronisation von Spielzuständen.'
+description: 'Für zwei Spieler an einer Tastatur. Je näher der Ball an der Schlägerkante auftrifft, desto steiler prallt er ab.'
 image: '/games/pong/images/pong.png'
-video: '/portfolioSite/games/pong/videos/pong.mp4'
-gif: ''
-engine: ''
+video: '/games/pong/videos/pong.mp4'
 framework: 'SFML'
 language: 'C++'
-devtime: 'ca. 1 Monate'
+devtime: 'ca. 1 Monat'
 githubLink: 'https://github.com/jjmercado/Pong'
 buildsystem: 'CMake'
 downloads:
@@ -18,11 +16,7 @@ tags:
     - SFML
 ---
 
-### Projektbeschreibung: Pong
-
-Dieses Projekt ist meine Umsetzung des Arcade-Klassikers Pong, ausgelegt als lokales 2-Spieler-Spiel. Entwickelt in C++ mit der SFML-Bibliothek, bietet es eine solide Basis, die gerne erweitert werden kann.
-
-### Das Spielprinzip
+## Das Spielprinzip
 
 Pong simuliert ein Tischtennis-Duell. Der Ball prallt von Wänden und Paddles ab.
  
@@ -33,14 +27,14 @@ Pong simuliert ein Tischtennis-Duell. Der Ball prallt von Wänden und Paddles ab
 
 - **Game-Loop:** Saubere Trennung von Input, Spiellogik und Rendering für flüssiges Gameplay.
 
-### Steuerung
+## Steuerung
 
 Das Spiel ist für zwei Spieler an einer Tastatur konzipiert:
 
 - Linker Spieler: Tasten <kbd>W</kbd> (hoch) und <kbd>S</kbd> (runter)
 - Rechter Spieler: Pfeiltasten <kbd>Oben</kbd> und <kbd>Unten</kbd>
 
-### Technische Highlights & Features
+## Technische Highlights & Features
 
 - **Vektor-Reflexion:** Mathematische Berechnung der Abprallwinkel. Die Flugbahn wird manipuliert, je nachdem, an welcher Stelle des Paddles der Ball auftrifft (Steilerer Winkel bei Treffern an den Kanten).
  

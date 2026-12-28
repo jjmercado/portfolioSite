@@ -1,3 +1,22 @@
+const baseURL = '/portfolioSite/'
+
+// Alte Adressen aus der Devlog-Zeit, damit geteilte Links nicht ins Leere laufen
+const redirects: Record<string, string> = {
+  '/skills': '/about',
+  '/status': '/games/blackbird',
+  '/devlog': '/games/blackbird',
+  '/devlog/project/blackbird': '/games/blackbird',
+  '/devlog/blackbird/die-vision': '/games/blackbird',
+  '/devlog/blackbird/statusquo': '/games/blackbird',
+  '/devlog/blackbird/erlauterung': '/games/blackbird',
+  '/devlog/blackbird/retopowarrior': '/games/blackbird/retopology',
+  '/devlog/blackbird/texturing': '/games/blackbird/texturing',
+  '/devlog/blackbird/texturing2': '/games/blackbird/texturing',
+  '/devlog/blackbird/rigging': '/games/blackbird/rigging',
+  '/devlog/blackbird/weightpaint': '/games/blackbird/weight-painting',
+  '/devlog/blackbird/animation': '/games/blackbird/animation',
+}
+
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -7,25 +26,24 @@ export default defineNuxtConfig({
     '@nuxt/content',
     '@nuxt/image'
   ],
+  tailwindcss: { cssPath: '~/assets/css/tailwind.css' },
   app: {
-    baseURL: '/portfolioSite/',
+    baseURL,
     head: {
-      title: 'Jeremy | Game Dev & Software Engineer', // Standard-Titel
       htmlAttrs: { lang: 'de' },
-      link: [{ rel: 'icon', type: 'image/x-icon', href: '/portfolioSite/favicon.ico' }],
-      meta: [
-        { charset: 'utf-8' },
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { 
-          name: 'description', 
-          content: 'Entdecke das Portfolio von Jeremy: Innovative, selbst programmierte Spiele zum Download, detaillierte Devlogs und tiefe Einblicke in meinen Code. Erfahre mehr über meine Skills als Software Engineer!' 
-        }
-      ],
+      link: [{ rel: 'icon', type: 'image/x-icon', href: `${baseURL}favicon.ico` }],
     }
+  },
+  routeRules: Object.fromEntries(
+    Object.entries(redirects).map(([from, to]) => [from, { redirect: baseURL + to.slice(1) }])
+  ),
+  nitro: {
+    prerender: { routes: Object.keys(redirects) }
   },
   content: {
     renderer: {
       anchorLinks: {
+        h2: false,
         h3: false,
         h4: false
       }

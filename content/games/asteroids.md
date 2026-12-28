@@ -1,13 +1,11 @@
 ---
 title: 'Asteroids'
-description: 'Dieses Projekt ist meine Implementierung des Arcade-Klassikers Asteroids, entwickelt in C++ unter Verwendung der SFML-Bibliothek. Das Ziel war es, die grundlegenden Mechaniken eines 2D-Space-Shooters von Grund auf zu programmieren.'
+description: 'Raumschiff, Asteroiden und viel Vektorrechnung. Getroffene Brocken zerfallen in kleinere, schnellere Stücke.'
 image: '/games/asteroids/images/Asteroids.png'
-video: '/portfolioSite/games/asteroids/videos/Asteroids.mp4'
-gif: ''
-engine: ''
+video: '/games/asteroids/videos/Asteroids.mp4'
 framework: 'SFML'
 language: 'C++'
-devtime: 'ca. 1 Monate'
+devtime: 'ca. 1 Monat'
 githubLink: 'https://github.com/jjmercado/Asteroids'
 buildsystem: 'CMake'
 downloads:
@@ -18,11 +16,7 @@ tags:
     - SFML
 ---
 
-### Projektbeschreibung: Asteroids
-
-Dieses Projekt ist meine Implementierung des Arcade-Klassikers Asteroids, entwickelt in C++ unter Verwendung der SFML-Bibliothek (Simple and Fast Multimedia Library). Das Ziel war es, die grundlegenden Mechaniken eines 2D-Space-Shooters von Grund auf zu programmieren.
-
-### Das Spielprinzip
+## Das Spielprinzip
 
 Der Spieler steuert ein dreieckiges Raumschiff in einem zweidimensionalen Asteroidenfeld. Die Besonderheit liegt in der Steuerung und der Physik:
 
@@ -30,13 +24,11 @@ Der Spieler steuert ein dreieckiges Raumschiff in einem zweidimensionalen Astero
 
 - **Zerstörung:** Große Asteroiden zerfallen bei Treffern in kleinere, schnellere Fragmente.
 
-### Steuerung
-
-Das Spiel ist für zwei Spieler an einer Tastatur konzipiert:
+## Steuerung
 
 - Raumschiff: Taste <kbd>W</kbd> (vorwärts), <kbd>A</kbd> (links Rotieren), <kbd>D</kbd> (rechts Rotieren) und <kbd>Leertaste</kbd> (schießen)
 
-### Technische Highlights & Features
+## Technische Highlights & Features
 
 - **Vektorphysik:** Berechnung Rotation und Geschwindigkeit basierend auf vektorieller Mathematik.
 

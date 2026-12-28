@@ -1,13 +1,11 @@
 ---
 title: 'Snake Classic'
-description: 'Dieses Projekt ist meine Implementierung des Arcade-Klassikers Snake, entwickelt in C++ unter Verwendung der SFML-Bibliothek. Das Ziel war es, die grundlegenden Mechaniken des Spiels von Grund auf zu programmieren.'
+description: 'Die Schlange bewegt sich im Raster und wächst mit jedem Bissen. Nach einem Crash geht es sofort von vorn los.'
 image: '/games/snake-classic/images/snake-classic.png'
-video: '/portfolioSite/games/snake-classic/videos/snake-classic.mp4'
-gif: ''
-engine: ''
+video: '/games/snake-classic/videos/snake-classic.mp4'
 framework: 'SFML'
 language: 'C++'
-devtime: 'ca. 1 Monate'
+devtime: 'ca. 1 Monat'
 githubLink: 'https://github.com/jjmercado/Snake_classic'
 buildsystem: 'CMake'
 downloads:
@@ -18,11 +16,7 @@ tags:
     - SFML
 ---
 
-### Projektbeschreibung: Snake
-
-Dieses Projekt ist meine Umsetzung des legendären Arcade-Klassikers Snake, entwickelt in C++ mit der SFML-Bibliothek. Das Ziel des Projekts war die Implementierung einer dynamischen Listen-Logik und eines grid-basierten Bewegungssystems, um die klassischen Gameplay-Mechaniken originalgetreu nachzubilden.
-
-### Das Spielprinzip
+## Das Spielprinzip
 
 Der Spieler steuert eine Schlange durch ein zweidimensionales Spielfeld. Mit jedem aufgenommenen Item wächst die Schlange, was die Navigation zunehmend erschwert. Die Kernmechaniken umfassen:
 
@@ -32,11 +26,11 @@ Der Spieler steuert eine Schlange durch ein zweidimensionales Spielfeld. Mit jed
 
 - Neustart: Das Spiel endet nicht es startet immer wieder neu, sobald der Kopf die Spielfeldbegrenzung berührt oder mit dem eigenen Körper kollidiert (Self-Collision).
 
-### Steuerung
+## Steuerung
 
 - Schlange: Taste <kbd>W</kbd> (hoch), <kbd>S</kbd> (runter), <kbd>A</kbd> (links) und <kbd>D</kbd> (rechts)
 
-### Technische Highlights & Features
+## Technische Highlights & Features
 
 - Datenstrukturen: Effiziente Verwaltung der Schlangensegmente, um das Nachrücken der Glieder performant zu berechnen.
 

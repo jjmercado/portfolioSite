@@ -1,6 +1,6 @@
 # 🌐 Mein Game-Dev Portfolio (Source Code)
 
-Dies ist das Repository für meine persönliche Portfolio-Website. Hier präsentiere ich meine Reise als Spieleentwickler, meine Projekte und meinen Lernfortschritt.
+Dies ist das Repository für meine persönliche Portfolio-Website. Sie zeigt mein Spiel Blackbird, vier Arcade-Klassiker in C++ und wer dahintersteckt.
 
 👉 **Live-Version ansehen:** [https://jjmercado.github.io/portfolioSite/]
 
@@ -11,7 +11,7 @@ Diese Seite dient als zentraler Hub für alle meine kreativen Arbeiten:
 * **Deep Dives:** Erklärungen zu den technischen Hintergründen und Code-Strukturen.
 * **Downloads:** Direkte Links zu ausführbaren Dateien für **Windows & Linux**.
 * **Interaktivität:** Möglichkeiten zum Selbstkompilieren und Erweitern der Projekte via GitHub-Links.
-* **Skills & DevLog:** Eine Übersicht meiner aktuellen Technologien, Skills und ein Logbuch über mein derzeitiges Hauptprojekt.
+* **Blackbird:** Mein Action-RPG in Entwicklung, mit Artikeln darüber, wie die Hauptfigur entstanden ist.
 
 ## ⚠️ Wichtige Hinweise zum Inhalt
 

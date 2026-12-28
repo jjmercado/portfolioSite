@@ -2,35 +2,18 @@ import { defineCollection, defineContentConfig, z } from '@nuxt/content'
 
 export default defineContentConfig({
   collections: {
-    devlog: defineCollection({
-      // Specify the type of content in this collection
-      type: 'page',
-      // Load every file inside the `content` directory
-      source: 'devlog/**'
-    }),
+    // "So entsteht es"-Artikel: zeitlos, sortiert nach Arbeitsschritt statt nach Datum
     blackbird: defineCollection({
-      // Specify the type of content in this collection
       type: 'page',
-      // Load every file inside the `content` directory
-      source: 'devlog/blackbird/*.md',      
+      source: { include: 'blackbird/*.md', prefix: '/games/blackbird' },
       schema: z.object({
-        date: z.date()
-      })
+        step: z.number(),
+        image: z.string(),
+      }),
     }),
-    // spaceTrader: defineCollection({
-    //   // Specify the type of content in this collection
-    //   type: 'page',
-    //   // Load every file inside the `content` directory
-    //   source: 'devlog/space-trader/*.md',
-    //   schema: z.object({
-    //     date: z.date()
-    //   })
-    //}),
     games: defineCollection({
-      // Specify the type of content in this collection
       type: 'page',
-      // Load every file inside the `content` directory
-      source: 'games/*.md'
-    })
-  }
+      source: 'games/*.md',
+    }),
+  },
 })

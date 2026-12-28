@@ -1,28 +1,22 @@
 ---
 title: 'Pac-Man'
-description: 'Dieses Projekt ist meine Implementierung des zeitlosen Arcade-Hits Pac-Man, entwickelt in C++ unter Verwendung der SFML-Bibliothek. Der Fokus lag hierbei auf der Umsetzung komplexer Pfadfindungs-Algorithmen und einer kachel-basierten (Tile-based) Weltlogik.'
+description: 'Labyrinth, vier Geister und Power-Pellets. An den Kreuzungen stehen unsichtbare Schilder, die den Geistern ihre möglichen Wege zeigen.'
 image: '/games/pac-man/images/pac-man.png'
-video: '/portfolioSite/games/pac-man/videos/pac-man.mp4'
-gif: ''
-engine: ''
+video: '/games/pac-man/videos/pac-man.mp4'
 framework: 'SFML'
 language: 'C++'
 devtime: 'ca. 3 Monate'
 githubLink: 'https://github.com/jjmercado/Pac-Man'
 buildsystem: 'CMake'
 downloads:
-    windows: '/downloads/PacMan.zip'
+    windows: '/downloads/Pac-Man.zip'
     linux: '/downloads/PacMan.tar.gz'
 tags:
     - C++
     - SFML
 ---
 
-### Projektbeschreibung: Pac-Man
-
-Dieses Projekt ist meine Implementierung des zeitlosen Arcade-Hits Pac-Man, entwickelt in C++ unter Verwendung der SFML-Bibliothek. Der Fokus lag hierbei auf der Umsetzung komplexer Pfadfindungs-Algorithmen und einer kachel-basierten (Tile-based) Weltlogik.
-
-### Das Spielprinzip
+## Das Spielprinzip
 
 Der Spieler steuert Pac-Man durch ein Labyrinth, mit dem Ziel, alle Punkte (Pellets) zu fressen, während er vier Geistern ausweicht. Das Gameplay zeichnet sich durch folgende Mechaniken aus:
 
@@ -32,13 +26,11 @@ Der Spieler steuert Pac-Man durch ein Labyrinth, mit dem Ziel, alle Punkte (Pell
 
 - Warp-Tunnel: Seitliche Ausgänge, die den Spieler sofort auf die gegenüberliegende Seite des Spielfelds transportieren.
 
-### Steuerung
-
-Das Spiel ist für zwei Spieler an einer Tastatur konzipiert:
+## Steuerung
 
 - Pac-Man: Tasten <kbd>W</kbd> (Hoch), <kbd>S</kbd> (Runter), <kbd>A</kbd> (Links), <kbd>D</kbd> (Rechts)
 
-### Technische Highlights & Features
+## Technische Highlights & Features
 
 - Wegfindungs-KI: Die Wegfindung basiert auf "Schildern" die an den Kreuzungen stehen und
 eine zufällige Auswahl an Wegen, nach Kreuzung, bietet.
