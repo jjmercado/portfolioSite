@@ -18,7 +18,7 @@
       <button
         type="button"
         class="absolute bottom-3 right-3 flex h-10 w-10 items-center justify-center rounded-full bg-black/70 text-white hover:bg-black"
-        :aria-label="playing ? 'Video anhalten' : 'Video abspielen'"
+        :aria-label="playing ? t('Pause video', 'Video anhalten') : t('Play video', 'Video abspielen')"
         @click="toggle"
       >
         <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
@@ -42,6 +42,7 @@ const props = defineProps<{
   frameClass?: string
 }>()
 
+const { t } = useLocale()
 const frame = computed(() => props.frameClass ?? 'rounded-lg bg-black')
 const video = ref<HTMLVideoElement>()
 const playing = ref(false)

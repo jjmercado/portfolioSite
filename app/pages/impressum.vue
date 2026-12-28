@@ -1,28 +1,30 @@
 <template>
-  <LegalPage title="Impressum">
-    <h2>Anbieter</h2>
+  <LegalPage :title="t('Legal notice', 'Impressum')">
+    <h2>{{ t('Provider', 'Anbieter') }}</h2>
     <p>
       {{ OWNER.name }}<br>
       {{ OWNER.street }}<br>
       {{ OWNER.city }}<br>
-      {{ OWNER.country }}
+      {{ t('Germany', 'Deutschland') }}
     </p>
 
-    <h2>Kontakt</h2>
+    <h2>{{ t('Contact', 'Kontakt') }}</h2>
     <p>
-      Telefon: {{ OWNER.phone }}<br>
-      E-Mail: <a :href="`mailto:${CONTACT_EMAIL}`">{{ CONTACT_EMAIL }}</a>
+      {{ t('Phone', 'Telefon') }}: {{ OWNER.phone }}<br>
+      {{ t('Email', 'E-Mail') }}: <a :href="`mailto:${CONTACT_EMAIL}`">{{ CONTACT_EMAIL }}</a>
     </p>
 
-    <h2>Umsatzsteuer</h2>
-    <p>Umsatzsteuer-Identifikationsnummer: {{ OWNER.vatId }}</p>
+    <h2>{{ t('VAT', 'Umsatzsteuer') }}</h2>
+    <p>{{ t('VAT identification number', 'Umsatzsteuer-Identifikationsnummer') }}: {{ OWNER.vatId }}</p>
   </LegalPage>
 </template>
 
 <script setup lang="ts">
+const { t } = useLocale()
+
 usePageMeta({
-  title: 'Impressum | Jeremy Mercado',
-  description: 'Anbieterkennzeichnung',
+  title: t('Legal notice | Jeremy Mercado', 'Impressum | Jeremy Mercado'),
+  description: t('Provider information', 'Anbieterkennzeichnung'),
   path: '/impressum',
 })
 useSeoMeta({ robots: 'noindex, follow' })

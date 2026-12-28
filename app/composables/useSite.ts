@@ -4,10 +4,13 @@ export const SITE_URL = 'https://jjmercado.github.io/portfolioSite'
 export const asset = (path: string) =>
   useRuntimeConfig().app.baseURL.replace(/\/$/, '') + path
 
-/** Titel, Beschreibung, Vorschaubild und Canonical für eine Seite. */
+/** Titel, Beschreibung, Vorschaubild und Sprachverweise für eine Seite. `path` ist der Pfad ohne /de. */
 export const usePageMeta = (options: { title: string; description: string; path: string; image?: string }) => {
+  const { locale } = useLocale()
   const image = SITE_URL + (options.image ?? '/preview-image.jpg')
-  const url = SITE_URL + options.path
+  const en = SITE_URL + options.path
+  const de = SITE_URL + localizePath(options.path, 'de')
+  const url = locale.value === 'de' ? de : en
 
   useSeoMeta({
     title: options.title,
@@ -17,9 +20,17 @@ export const usePageMeta = (options: { title: string; description: string; path:
     ogImage: image,
     ogUrl: url,
     ogType: 'website',
+    ogLocale: locale.value === 'de' ? 'de_DE' : 'en_US',
     twitterCard: 'summary_large_image',
   })
-  useHead({ link: [{ rel: 'canonical', href: url }] })
+  useHead({
+    link: [
+      { rel: 'canonical', href: url },
+      { rel: 'alternate', hreflang: 'en', href: en },
+      { rel: 'alternate', hreflang: 'de', href: de },
+      { rel: 'alternate', hreflang: 'x-default', href: en },
+    ],
+  })
 }
 
 export const CONTACT_EMAIL = 'astralanvil@gmail.com'
@@ -29,7 +40,6 @@ export const OWNER = {
   name: 'Jeremy Mercado',
   street: 'Nürnberger Str. 29',
   city: '91220 Schnaittach',
-  country: 'Deutschland',
   phone: '015204219647',
   vatId: 'DE466450938',
 }
