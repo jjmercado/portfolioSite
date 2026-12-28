@@ -31,7 +31,7 @@ export default defineNuxtConfig({
     baseURL,
     head: {
       htmlAttrs: { lang: 'de' },
-      link: [{ rel: 'icon', type: 'image/x-icon', href: `${baseURL}favicon.ico` }],
+      link: [{ rel: 'icon', type: 'image/x-icon', href: `${baseURL}favicon.ico?v=2` }],
     }
   },
   routeRules: Object.fromEntries(

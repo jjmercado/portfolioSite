@@ -18,7 +18,7 @@
           <div>
             <h2 id="blackbird" class="h-section">Blackbird</h2>
             <p class="mt-3 max-w-2xl text-xl">
-              Ein Singleplayer-Action-RPG im Stil der alten MMOs, für Leute, die keine 40 Stunden pro Woche mehr zum Spielen haben. Prototyp in Entwicklung, für PC und Smartphone.
+              Ein High-Power-Fantasy-Rollenspiel mit allem, was mir an anderen Spielen Spaß macht, auch für Leute mit wenig Zeit. Prototyp in Entwicklung, für PC und Smartphone.
             </p>
           </div>
           <NuxtLink to="/games/blackbird" class="btn justify-self-start">Blackbird ansehen</NuxtLink>

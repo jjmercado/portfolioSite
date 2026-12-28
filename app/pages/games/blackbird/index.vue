@@ -3,7 +3,7 @@
     <div class="wrap pt-14">
       <h1 class="h-page">Blackbird</h1>
       <p class="mt-4 max-w-2xl text-xl">
-        Ein Singleplayer-Action-RPG, das deine Zeit respektiert: Dungeons, Handwerk und Ausrüstung wie in einem MMO, aber so gebaut, dass sich auch ein kurzer Abend lohnt.
+        Ein High-Power-Fantasy-Rollenspiel mit mächtigen Fähigkeiten, Fabelwesen und einem Drachen. So gebaut, dass sich auch ein kurzer Abend lohnt.
       </p>
       <p class="mt-4 text-base">Prototyp in Entwicklung, gebaut mit Unity (C#) und Blender für PC und Smartphone. Noch nicht veröffentlicht.</p>
       <video
@@ -27,10 +27,10 @@
       <h2 class="h-section">Die Idee</h2>
       <div class="mt-4 grid gap-4 md:grid-cols-2 md:gap-10">
         <p>
-          Ich mag die Welten von World of Warcraft, das übertriebene Design von Eudemons Online und die schnellen Kämpfe aus Cabal. Mit Familie und Job fehlt mir aber die Zeit für endloses Grinden. Blackbird soll das Beste daraus in ein Spiel für eine Person packen.
+          Ich mag die Welten von World of Warcraft, das übertriebene Design von Eudemons Online und die schnellen Kämpfe aus Cabal. Mit Familie und Job fehlt mir aber die Zeit für endloses Grinden. In Blackbird stecke ich deshalb die Elemente, die mir an solchen Spielen Spaß machen. Ein MMO wird es nicht.
         </p>
         <p>
-          Künstliche Schranken gibt es dabei nicht. Wer sich früh in ein gefährliches Gebiet traut, darf dort auch seltene Materialien mitnehmen.
+          Künstliche Schranken gibt es dabei nicht. Wer sich früh in ein gefährliches Gebiet traut, darf dort auch seltene Materialien mitnehmen. Messen kannst du dich lokal in der Arena. Vielleicht geht das später auch gegen andere, wenn es einmal einen Server dafür gibt.
         </p>
       </div>
     </section>
@@ -115,7 +115,7 @@ const evolution = [
 
 usePageMeta({
   title: 'Blackbird, ein Action-RPG in Entwicklung | Jeremy Mercado',
-  description: 'Trailer und Einblicke: ein Singleplayer-Action-RPG für PC und Smartphone, gebaut mit Unity und Blender. Dazu, wie die Hauptfigur entstanden ist.',
+  description: 'Trailer und Einblicke: ein High-Power-Fantasy-Rollenspiel für PC und Smartphone, gebaut mit Unity und Blender. Dazu, wie die Hauptfigur entstanden ist.',
   path: '/games/blackbird',
 })
 </script>

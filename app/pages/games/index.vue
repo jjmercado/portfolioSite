@@ -6,7 +6,7 @@
       <Clip src="/games/blackbird/videos/teaser.mp4" poster="/games/blackbird/images/teaser.jpg" label="Szenen aus Blackbird: das Dorf, Kämpfe mit Feuer und Kristallen und ein Drache" fill frame-class="aspect-video h-full bg-black" class="h-full" />
       <div class="p-6 sm:p-8">
         <h2 class="h-section">Blackbird</h2>
-        <p class="mt-3">Mein Hauptprojekt: ein Singleplayer-Action-RPG im Stil der alten MMOs, gebaut mit Unity und Blender.</p>
+        <p class="mt-3">Mein Hauptprojekt: ein High-Power-Fantasy-Rollenspiel, gebaut mit Unity und Blender. Darin steckt, was mir an anderen Spielen Spaß macht.</p>
         <NuxtLink to="/games/blackbird" class="btn mt-6">Blackbird ansehen</NuxtLink>
       </div>
     </section>
