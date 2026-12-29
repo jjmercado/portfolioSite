@@ -1,0 +1,1 @@
+import{e as s,c as o,a as e,t as n,h as c,o as _}from"./X4YeiDvP.js";const l={class:"wrap max-w-3xl pt-14"},r={class:"h-page"},i={class:"text-page mt-8"},p=s({__name:"LegalPage",props:{title:{}},setup(t){return(a,m)=>(_(),o("article",l,[e("h1",r,n(t.title),1),e("div",i,[c(a.$slots,"default")])]))}}),g=Object.assign(p,{__name:"LegalPage"});export{g as _};

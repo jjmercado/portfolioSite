@@ -1,0 +1,1 @@
+import{_ as o,c as s,o as r,h as n}from"./X4YeiDvP.js";const t={};function c(e,a){return r(),s("ol",null,[n(e.$slots,"default")])}const _=Object.assign(o(t,[["render",c]]),{__name:"ProseOl"});export{_ as default};
