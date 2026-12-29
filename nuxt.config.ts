@@ -1,4 +1,4 @@
-const baseURL = '/portfolioSite/'
+const baseURL = '/'
 
 // Alte Adressen aus der Devlog-Zeit, damit geteilte Links nicht ins Leere laufen (die Texte waren deutsch)
 const redirects: Record<string, string> = {

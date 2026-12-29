@@ -1,6 +1,6 @@
-export const SITE_URL = 'https://jjmercado.github.io/portfolioSite'
+export const SITE_URL = 'https://jeremymercado.dev'
 
-/** Pfad zu einer Datei in public/, inklusive baseURL (GitHub Pages liegt in einem Unterordner). */
+/** Pfad zu einer Datei in public/, inklusive baseURL. */
 export const asset = (path: string) =>
   useRuntimeConfig().app.baseURL.replace(/\/$/, '') + path
 
